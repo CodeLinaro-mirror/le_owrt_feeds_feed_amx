@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=libamxa
-PKG_VERSION:=v0.13.0
+PKG_VERSION:=test_PPW-2207
 SHORT_DESCRIPTION:=Access control verification
 
-PKG_SOURCE:=libamxa-v0.13.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/libraries/libamxa/-/archive/v0.13.0
-PKG_HASH:=7d36b3a7ff4643f3a94264118d9d32e90b4c709d90ce15afdd56c23ef1752f3f
-PKG_BUILD_DIR:=$(BUILD_DIR)/libamxa-v0.13.0
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=test_PPW-2207
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/libraries/libamxa.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
