@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=mod-busstats
-PKG_VERSION:=v0.6.0
+PKG_VERSION:=dev_v12
 SHORT_DESCRIPTION:=Bus statistics
 
-PKG_SOURCE:=mod-busstats-v0.6.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/modules/amx_dm_mods/mod-busstats/-/archive/v0.6.0
-PKG_HASH:=cfaac952d44e88e7cd78aed8c8bd9ae81fd172bc1edf8168b61bfd98c1eedcab
-PKG_BUILD_DIR:=$(BUILD_DIR)/mod-busstats-v0.6.0
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=dev_v12
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/modules/amx_dm_mods/mod-busstats.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
