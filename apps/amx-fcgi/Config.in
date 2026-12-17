@@ -19,6 +19,11 @@ config SAH_AMX_FCGI_STOP_ORDER
     int "Shutdown order for the amx-fcgi plugin"
     default 10
 
+config SAH_AMX_FCGI_SESSION_DUMMY
+    bool "Install and accept the dummy session controller (development builds only)"
+    depends on SAH_AMX_FCGI && PRPL_DEVELOPMENT_BUILD
+    default n
+
 endmenu
 
 endif
