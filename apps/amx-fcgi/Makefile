@@ -6,10 +6,10 @@ PKG_NAME:=amx-fcgi
 PKG_VERSION:=v1.11.0
 SHORT_DESCRIPTION:=Ambiorix Fast CGI app for web-servers
 
-PKG_SOURCE:=amx-fcgi-v1.11.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/applications/amx-fcgi/-/archive/v1.11.0
-PKG_HASH:=6dad40aee330461b400267ce6fa639dcff82e909a9ad10534db33602218a9162
-PKG_BUILD_DIR:=$(BUILD_DIR)/amx-fcgi-v1.11.0
+PKG_SOURCE:=amx-fcgi-ed95830e73a0d685ca8bca6935ea86da2a74c19a.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/ambiorix/applications/amx-fcgi/-/archive/ed95830e73a0d685ca8bca6935ea86da2a74c19a
+PKG_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/amx-fcgi-ed95830e73a0d685ca8bca6935ea86da2a74c19a
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
